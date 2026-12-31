@@ -21,9 +21,10 @@ Ta repozitorij vsebuje dokumentacijo celotnega sistema. Vsaka storitev je v svoj
 
 ## Dokumentacija
 
+- [Uporabniške zgodbe](docs/uporabniske-zgodbe.md)
 - [C4: kontekst in storitve](docs/c4/)
 - [ADR-ji](docs/adr/)
 
 ## Zagon in testi
 
-Navodila za zagon in teste so v README-ju vsake storitve.
+Navodila za zagon in teste posamezne storitve so v njenem README-ju. Celotno aplikacijo zaženeš z repozitorijem [namestitev](https://github.com/PRPO-projekt-dostave-hrane/namestitev).
